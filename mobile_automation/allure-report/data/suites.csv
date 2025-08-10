@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify that user can successfully login to ework app with valid credentials","13149","TC-MOBILE-001: As a QA SALESMAN, I am able to login ework - SFA Apps with valid username and password","tests","Mon Aug 11 05:39:02 WIB 2025","passed","Mon Aug 11 05:39:15 WIB 2025","TestLogin","test_TC1login","",""
+"Verify that user can successfully login to ework app with valid credentials","64718","TC-MOBILE-002: As a QA SALESMAN, I am able to Create Customer with valid data","tests","Mon Aug 11 05:39:22 WIB 2025","passed","Mon Aug 11 05:40:27 WIB 2025","TestLogin","test_TC2customer","",""

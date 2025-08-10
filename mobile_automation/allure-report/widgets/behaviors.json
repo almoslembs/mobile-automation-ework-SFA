@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"56a48e25b7264e4e58b521b9d71a8943","name":"Authentication Login","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}},{"uid":"7b1d244d23ad777516821785ae72a296","name":"Create Customer","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}}]}
